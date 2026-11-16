@@ -234,7 +234,11 @@ public final class NaCMending extends JavaPlugin implements Listener, CommandExe
 
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
     public void onAcquireTrade(VillagerAcquireTradeEvent event) {
-        if (event.getEntity().getProfession() == Villager.Profession.LIBRARIAN && hasMending(event.getRecipe().getResult())) event.setCancelled(true);
+        if (event.getEntity() instanceof Villager villager
+        && villager.getProfession() == Villager.Profession.LIBRARIAN
+        && hasMending(event.getRecipe().getResult())) {
+    event.setCancelled(true);
+}
     }
 
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
