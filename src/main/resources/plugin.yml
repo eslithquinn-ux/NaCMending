@@ -1,0 +1,15 @@
+name: NaCMending
+version: 1.0.0
+main: dev.nac.mending.NaCMending
+api-version: '26.3'
+author: NaC
+load: POSTWORLD
+description: Wandering Trader exclusive Mending with timed local spawns.
+commands:
+  nacmending:
+    description: Manage NaCMending
+    usage: /nacmending <status|spawn|reload>
+    permission: nacmending.admin
+permissions:
+  nacmending.admin:
+    default: op

@@ -1,0 +1,16 @@
+# All durations are real-world minutes, not Minecraft time.
+spawn-interval-minutes: 60
+spawn-min-distance: 24
+spawn-max-distance: 48
+spawn-location-attempts: 30
+max-active-per-player: 1
+inactivity-minutes: 180
+announcement-radius-blocks: 64
+announcement: '&6[Merchant] &eA Wandering Trader has appeared nearby!'
+# Set false to allow vanilla naturally spawning traders (they still receive the Mending offer).
+replace-natural-wandering-traders: true
+mending-diamonds: 3
+mending-books: 1
+mending-stock: 3
+# Also strip Mending from generated equipment, not just enchanted books.
+strip-mending-from-generated-loot: true
