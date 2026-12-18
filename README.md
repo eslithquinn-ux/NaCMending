@@ -1,6 +1,17 @@
-# NaCMending v1.0.0 (Paper 26.3)
+<div align="center">
 
-**Status: source prototype, not compiled or server-tested.** This is a server-side plugin; players do not install anything.
+# NaCMending
+
+Move Mending trades from librarians to wandering traders and limit other sources of the enchantment.
+
+`Paper 26.3` · `v1.0.0` · `Server only`
+
+[**Features**](#features) · [**Build**](#build) · [**Admin commands**](#admin-commands) · [**Testing**](#known-limitations-and-test-checklist)
+
+</div>
+
+> [!CAUTION]
+> **Source prototype.** Compilation and server testing are unverified. Test on a copy of your world before changing existing trades. Players need no client installation.
 
 ## Features
 
